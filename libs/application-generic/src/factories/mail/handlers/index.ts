@@ -17,5 +17,6 @@ export * from './postmark.handler';
 export * from './resend.handler';
 export * from './sendgrid.handler';
 export * from './sendinblue.handler';
+export * from './sequenzy.handler';
 export * from './ses.handler';
 export * from './sparkpost.handler';

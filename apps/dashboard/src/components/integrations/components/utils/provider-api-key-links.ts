@@ -50,6 +50,7 @@ export const PROVIDER_KEY_PAGES = {
   },
   [EmailProviderIdEnum.Anypost]: { url: 'https://anypost.com/docs/authentication' },
   [EmailProviderIdEnum.Plunk]: { url: 'https://docs.useplunk.com/guides/api-keys' },
+  [EmailProviderIdEnum.Sequenzy]: { url: 'https://docs.sequenzy.com/authentication' },
   [EmailProviderIdEnum.SparkPost]: { url: 'https://app.sparkpost.com/account/api-keys' },
 
   // SMS

@@ -27,6 +27,7 @@ import {
   resendConfig,
   sendgridConfig,
   sendinblueConfig,
+  sequenzyConfig,
   sesConfig,
   sparkpostConfig,
 } from '../credentials';
@@ -183,6 +184,14 @@ export const emailProviders: IProviderConfig[] = [
     credentials: plunkConfig,
     docReference: `https://docs.novu.co/platform/integrations/email/plunk${UTM_CAMPAIGN_QUERY_PARAM}`,
     logoFileName: { light: 'plunk.png', dark: 'plunk.png' },
+  },
+  {
+    id: EmailProviderIdEnum.Sequenzy,
+    displayName: 'Sequenzy',
+    channel: ChannelTypeEnum.EMAIL,
+    credentials: sequenzyConfig,
+    docReference: `https://docs.novu.co/platform/integrations/email/sequenzy${UTM_CAMPAIGN_QUERY_PARAM}`,
+    logoFileName: { light: 'sequenzy.svg', dark: 'sequenzy.svg' },
   },
   {
     id: EmailProviderIdEnum.SparkPost,

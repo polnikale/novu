@@ -137,7 +137,7 @@ Novu provides a single API to manage providers across multiple channels with a s
 Expand a channel below to browse supported providers.
 
 <details>
-<summary><strong>💌 Email</strong> (20 providers)</summary>
+<summary><strong>💌 Email</strong> (21 providers)</summary>
 
 | Provider |
 | --- |
@@ -160,6 +160,7 @@ Expand a channel below to browse supported providers.
 | [Postmark](https://github.com/novuhq/novu/tree/next/packages/providers/src/lib/email/postmark) |
 | [Resend](https://github.com/novuhq/novu/tree/next/packages/providers/src/lib/email/resend) |
 | [SendGrid](https://github.com/novuhq/novu/tree/next/packages/providers/src/lib/email/sendgrid) |
+| [Sequenzy](https://github.com/novuhq/novu/tree/next/packages/providers/src/lib/email/sequenzy) |
 | [SparkPost](https://github.com/novuhq/novu/tree/next/packages/providers/src/lib/email/sparkpost) |
 
 </details>

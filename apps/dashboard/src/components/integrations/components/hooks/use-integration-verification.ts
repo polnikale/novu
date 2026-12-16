@@ -56,6 +56,7 @@ const PROVIDERS_WITH_CONNECTION_TEST: ReadonlySet<string> = new Set<string>([
   EmailProviderIdEnum.Resend,
   EmailProviderIdEnum.SES,
   EmailProviderIdEnum.SendGrid,
+  EmailProviderIdEnum.Sequenzy,
   EmailProviderIdEnum.SparkPost,
   SmsProviderIdEnum.AfricasTalking,
   SmsProviderIdEnum.BrevoSms,

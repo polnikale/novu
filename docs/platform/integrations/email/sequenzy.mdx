@@ -1,0 +1,48 @@
+---
+title: "Sequenzy Email Integration with Novu"
+sidebarTitle: 'Sequenzy'
+description: "Connect Sequenzy to Novu to send transactional emails through workflows. Store your Sequenzy API key in the Novu dashboard and deliver via the Sequenzy transactional email API."
+---
+
+You can use the [Sequenzy](https://www.sequenzy.com/) provider to send transactional emails to your customers using the Novu Platform with a single API to create multi-channel experiences.
+
+## Getting Started
+
+To use the Sequenzy provider in the email channel, you will need a Sequenzy account and an API key to add to the Sequenzy integration on the Novu platform.
+
+## Get API Key
+
+To generate an API key in Sequenzy:
+
+- Log in to your Sequenzy account.
+- Open **Settings → API Keys & SMTP** and create a workspace API key (`seq_live_...`) with the `transactional:send` permission (and optionally `transactional:read`).
+- Copy the API key. See the [Sequenzy authentication docs](https://docs.sequenzy.com/authentication) for details.
+
+## Authenticate your sender identity
+
+Before sending emails, add and verify your sending domain in your Sequenzy workspace so emails can be sent from your `From` address.
+
+## Create a Sequenzy integration with Novu
+
+- Visit the [Integrations](https://dashboard.novu.co/integrations?utm_campaign=docs-sequenzy) page on Novu.
+- Click **Add provider**.
+- Select **Sequenzy**.
+- Enter your Sequenzy API key, the `From email address`, and the `Sender name`.
+- Confirm **Active Integration** is on. New integrations start active by default.
+- Click **Create Integration**.
+
+You should now be able to send notifications using Sequenzy in Novu.
+
+## Next Steps
+
+<Columns cols={2}>
+  <Card title="Configure bcc, cc, and reply-to" href="/platform/integrations/email#sending-email-overrides">
+    Learn how to configure bcc, cc, and reply-to for your email notifications using email overrides
+  </Card>
+  <Card title="Sending email attachments" href="/platform/integrations/email#sending-email-attachments">
+    Learn how to send attachments with email notifications
+  </Card>
+  <Card title="Use different email integration" href="/platform/integrations/email#sending-email-overrides">
+    Learn how to use different email provider integrations to be used to send emails
+  </Card>
+</Columns>

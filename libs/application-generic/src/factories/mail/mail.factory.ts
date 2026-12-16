@@ -20,6 +20,7 @@ import {
   SESHandler,
   SendgridHandler,
   SendinblueHandler,
+  SequenzyHandler,
   SparkPostHandler,
 } from './handlers';
 import { IMailFactory, IMailHandler } from './interfaces';
@@ -47,6 +48,7 @@ export class MailFactory implements IMailFactory {
     new NovuEmailHandler(),
     new BrazeEmailHandler(),
     new AnypostHandler(),
+    new SequenzyHandler(),
   ];
 
   getHandler(

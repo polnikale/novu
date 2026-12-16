@@ -28,6 +28,7 @@ export const emailProviderSchemas = {
   resend: genericProviderSchemas,
   sendgrid: sendgridProviderSchemas,
   sendinblue: genericProviderSchemas,
+  sequenzy: genericProviderSchemas,
   ses: genericProviderSchemas,
   sparkpost: genericProviderSchemas,
 } as const satisfies Record<EmailProviderIdEnum, { output: JsonSchema }>;
